@@ -746,7 +746,7 @@
   },
   "B0HCCKBYBT": {
     "title": "Hot Wheels",
-    "in_stock": true,
+    "in_stock": false,
     "price": "₹501"
   },
   "B0HCCYFYYD": {
@@ -783,5 +783,10 @@
     "title": "Hot Wheels",
     "in_stock": true,
     "price": "₹441"
+  },
+  "B0DHSFBRPB": {
+    "title": "LEGO",
+    "in_stock": true,
+    "price": "₹1,649"
   }
 }
